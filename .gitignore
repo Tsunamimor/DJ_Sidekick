@@ -13,6 +13,15 @@ data/
 *.ogg
 *.stem.mp4
 
+# Test library safety net - only the README is tracked
+test_library/*
+!test_library/README.md
+
+# Local config (personal paths) and Claude Code worktrees
+config/local.toml
+.claude/worktrees/
+.claude/settings.local.json
+
 # Python
 __pycache__/
 *.pyc

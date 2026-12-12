@@ -24,22 +24,28 @@ Paddy is the product owner, not an experienced coder. Explain choices in plain E
 
 ## Rule 2 – Prove nothing changed
 
-- Before and after every scan or analysis run, run the checksum check (`shared/checksum_check.py` once it exists).
-- If any music file has changed, stop all work and report it immediately.
+- Before and after every scan or analysis run, run the checksum check:
+  `python shared/checksum_check.py check --library test` (or `--library music` for the full library).
+- If it reports any change ("STOP WORK"), stop all work and report it to Paddy immediately.
+- Never re-baseline (`baseline --force`) unless Paddy asks, e.g. after he retags in Picard.
 
 ## Rule 3 – Test library first
 
 - Every new feature runs on the test library first, never straight on the full library.
 - Only move to the real library when Paddy says so.
 
-## Paths (Paddy to fill in during week 0)
+## Paths
+
+The same paths live in `config/local.toml` (git-ignored); code reads them from there and never hard-codes them.
 
 | What | Path |
 |---|---|
-| Music library (read-only) | `TODO` |
-| Test library (~2,000 tracks, read-only) | `TODO` |
-| Mixxx database (copy it, never write) | `TODO` |
+| Music library (read-only) | `TODO` – Paddy to fill in |
+| Test library (~3,000 tracks, read-only, built by hand by Paddy) | `D:\Paddy\DJ_Sidekick_TestLibrary` |
+| Mixxx database (copy it, never write) | `C:\Users\paddy\AppData\Local\Mixxx\mixxxdb.sqlite` |
 | Project data (database, caches, logs) | `data/` in this repo |
+
+Claude Code and the brain run under the read-only Windows account `djbrain` (see `docs/05_Week0_Checklist.md`).
 
 ## Environment
 

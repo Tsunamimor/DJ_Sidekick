@@ -1,0 +1,13 @@
+# Copy this file to config/local.toml (git-ignored) and fill in your paths.
+# Code reads paths from config/local.toml and never hard-codes them.
+# All music paths are READ-ONLY (CLAUDE.md Rule 1).
+
+[libraries]
+# Full music library - leave empty until Paddy fills it in.
+music = ""
+# Test library, about 3,000 tracks, built by hand.
+test = 'D:\Paddy\DJ_Sidekick_TestLibrary'
+
+[mixxx]
+# Live Mixxx database: only ever read from a COPY, never this file.
+database = 'C:\Users\paddy\AppData\Local\Mixxx\mixxxdb.sqlite'
