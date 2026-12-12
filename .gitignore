@@ -1,0 +1,27 @@
+# Local data - never commit
+data/
+*.sqlite
+*.db
+*.log
+
+# Music and audio - never commit
+*.mp3
+*.flac
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.stem.mp4
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
